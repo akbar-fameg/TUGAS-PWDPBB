@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Pilihan (Select & Checkbox)</title>
+</head>
+<body>
+
+  <h2>Form Pilihan</h2>
+
+  <!-- Dropdown Select -->
+  <label for="jurusan">Pilih Jurusan:</label><br>
+  <select id="jurusan" name="jurusan">
+    <option value="rpl">Rekayasa Perangkat Lunak</option>
+    <option value="tkj">Teknik Komputer dan Jaringan</option>
+    <option value="akuntansi">Akuntansi</option>
+    <option value="multimedia">Multimedia</option>
+  </select>
+
+  <br><br>
+
+  <!-- Checkbox -->
+  <label>Pilih Hobi:</label><br>
+  <input type="checkbox" id="hobi1" name="hobi[]" value="Membaca">
+  <label for="hobi1">Membaca</label><br>
+
+  <input type="checkbox" id="hobi2" name="hobi[]" value="Menulis">
+  <label for="hobi2">Menulis</label><br>
+
+  <input type="checkbox" id="hobi3" name="hobi[]" value="Bermain Musik">
+  <label for="hobi3">Bermain Musik</label><br>
+
+  <input type="checkbox" id="hobi4" name="hobi[]" value="Olahraga">
+  <label for="hobi4">Olahraga</label><br>
+
+  <br>
+  <button type="submit">Kirim</button>
+
+</body>
+</html>
